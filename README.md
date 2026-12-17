@@ -1,8 +1,6 @@
 # SME Valuation Toolkit
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the SME Valuation Toolkit dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/81fb409b-2ede-4135-b22c-f52982bac9fe
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 19 sec)](docs/media/demo.mp4)
 
