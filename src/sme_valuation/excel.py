@@ -13,7 +13,7 @@ from openpyxl.worksheet.worksheet import Worksheet
 from .valuation import Valuation
 
 AUD = '"A$"#,##0;[Red]("A$"#,##0);"–"'
-PCT = "0.00%"
+PCT = "0.000%"
 MULT = '0.00"x"'
 
 

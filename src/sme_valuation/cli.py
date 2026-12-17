@@ -30,9 +30,9 @@ def main() -> None:
         for label, amount in v.costs.items():
             print(
                 f"  {label:<24}",
-                f"{amount:.2f}" if label == "Beta" else f"{amount:.2%}",
+                f"{amount:.2f}" if label == "Beta" else f"{amount:.3%}",
             )
-        print(f"Applied WACC {v.rate:.2%} · {case.terminal_method}")
+        print(f"Applied WACC {v.rate:.3%} · {case.terminal_method}")
         print("DCF enterprise value", aud(v.base.enterprise))
         print("Less net debt", aud(case.net_debt))
         print("DCF equity value", aud(v.base.equity))

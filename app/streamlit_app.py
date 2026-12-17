@@ -82,16 +82,14 @@ def heatmap(grid: pd.DataFrame, method: str) -> None:
         level = (val - lo) / (hi - lo) if hi > lo else 0.5
         return f"background-color: rgb({int(252 - 121 * level)}, {int(234 - 23 * level)}, {int(213 - 19 * level)})"
 
-    view = grid.copy()
-    view.columns = [
-        f"{x:.2%}" if method == METHODS[0] else f"{x:.2f}×" for x in grid.columns
-    ]
-    view.index = [f"{x:.3%}" for x in grid.index]
+    # Keep numeric labels unique even when nearby rates round to the same text.
     style = (
-        view.style.map(shade)
+        grid.style.map(shade)
+        .format_index("{:.3%}", axis=0)
+        .format_index("{:.3%}" if method == METHODS[0] else "{:.3f}×", axis=1)
         .format(aud)
         .set_properties(
-            subset=([view.index[2]], [view.columns[2]]),
+            subset=([grid.index[2]], [grid.columns[2]]),
             **{"font-weight": "bold", "outline": "2px solid #00796b"},
         )
     )
@@ -237,6 +235,7 @@ def main() -> None:
             "valuation.xlsx",
             "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
             type="primary",
+            on_click="ignore",
             icon=":material/download:",
         )
     cards = [

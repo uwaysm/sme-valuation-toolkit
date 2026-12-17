@@ -20,3 +20,5 @@ def test_dashboard() -> None:
     app.number_input[0].set_value(2.5).run()
     assert not app.error and not app.exception
     assert len(app.get("plotly_chart")) == 1
+    app.number_input[0].set_value(14.22).run()
+    assert not app.exception and not app.error

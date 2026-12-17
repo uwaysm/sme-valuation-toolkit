@@ -60,13 +60,14 @@ def test_cli(tmp_path: Path) -> None:
     path = tmp_path / "exports" / "valuation.xlsx"
     result = run_cli("--out", str(path))
     assert result.returncode == 0, result.stderr
+    assert "14.225%" in result.stdout
     assert "A$3,689,109" in result.stdout
     assert "A$3,239,109" in result.stdout
     assert "SDE" in result.stdout
     assert load_workbook(path)["WACC"]["B17"].value == pytest.approx(0.14225)
     result = run_cli("--wacc", "0.14", "--exit-multiple", "5.0")
     assert result.returncode == 0, result.stderr
-    assert "14.00% · Exit multiple" in result.stdout
+    assert "14.000% · Exit multiple" in result.stdout
 
 
 @pytest.mark.parametrize(
