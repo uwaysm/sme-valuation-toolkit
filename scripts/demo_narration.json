@@ -1,0 +1,62 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "How do you tell if a small business is worth the asking price?",
+    "caption": "What would you pay for this business?"
+  },
+  {
+    "id": "sample",
+    "action": "show_sample",
+    "narration": "Kestrel is a fictional electrical business in Perth. The seller wants three point seven five million dollars. Our first estimate is just below that.",
+    "caption": "Kestrel Electrical Services  ·  Asking A$3.75 million"
+  },
+  {
+    "id": "forecast",
+    "action": "show_forecast",
+    "narration": "Over five years, annual cash flow is forecast to grow from about four hundred thousand dollars to nearly half a million.",
+    "caption": "How much cash could Kestrel generate?"
+  },
+  {
+    "id": "risk",
+    "action": "adjust_risk",
+    "narration": "What if Kestrel is riskier than we thought? A higher discount rate cuts today's value from three point six nine million to three point four six million dollars.",
+    "caption": "A higher discount rate lowers today’s value"
+  },
+  {
+    "id": "bridge",
+    "action": "show_bridge",
+    "narration": "The rate blends borrowing costs with the return investors expect. After subtracting net debt, just over three million dollars is left for the owners.",
+    "caption": "From business value to the owners’ share"
+  },
+  {
+    "id": "multiples",
+    "action": "adjust_multiple",
+    "narration": "Another way to set a price is to use a multiple of earnings. Let's cap that at four and a half times.",
+    "caption": "Test a lower ceiling of 4.5 times earnings"
+  },
+  {
+    "id": "ranges",
+    "action": "show_ranges",
+    "narration": "The dotted line marks the asking price. Both blue bars fall short, but the purple bars show that similar businesses could support that price.",
+    "caption": "Where does the asking price sit?"
+  },
+  {
+    "id": "sensitivity",
+    "action": "show_sensitivity",
+    "narration": "Start at each outlined value. Move right to see what faster growth or a higher resale price could add.",
+    "caption": "Test different growth rates and resale prices"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "One click saves the figures and assumptions in Excel, ready to discuss with the deal team.",
+    "caption": "Download the full analysis in Excel"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "Try the toolkit with the fictional sample and decide what you'd offer.",
+    "caption": "Explore the sample on GitHub"
+  }
+]
