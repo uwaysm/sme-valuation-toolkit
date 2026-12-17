@@ -60,7 +60,7 @@ def football_field(v: Valuation) -> go.Figure:
     pad = (high - low) * 0.21 or 1
     fig.update_layout(
         height=310,
-        margin={"l": 0, "r": 10, "b": 12, "t": 32},
+        margin={"l": 0, "r": 10, "b": 32, "t": 32},
         showlegend=False,
         plot_bgcolor="white",
         paper_bgcolor="white",
