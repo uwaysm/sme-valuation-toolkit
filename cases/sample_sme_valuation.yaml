@@ -1,0 +1,36 @@
+# Fictional sample data. Dollar amounts in AUD and rates in decimals.
+name: Kestrel Electrical Services Pty Ltd
+fictional: true
+comparables: ../data/sample/comparables.csv
+history:
+  - {year: 2023, revenue: 3800000, ebitda: 570000}
+  - {year: 2024, revenue: 4200000, ebitda: 672000}
+  - {year: 2025, revenue: 4600000, ebitda: 782000}
+debt: 590000
+cash: 140000
+owner_adjustment: 120000
+asking_price: 3750000  # Enterprise value
+# D&A, capital expenditure and incremental working capital as shares of revenue.
+forecast:
+  years: 5
+  growth: 0.055
+  margin: 0.17
+  depreciation: 0.025
+  capex: 0.035
+  change_nwc: 0.01
+  tax: 0.30
+capital:
+  risk_free: 0.04
+  equity_premium: 0.06
+  beta: 1.1
+  size_premium: 0.04
+  company_premium: 0.025
+  debt_cost: 0.08
+  debt_weight: 0.25
+  equity_weight: 0.75
+terminal_method: Gordon growth
+terminal_growth: 0.025
+exit_multiple: 4.5
+mid_year: false
+ebitda_range: [4.0, 5.5]
+sde_range: [2.5, 3.5]
